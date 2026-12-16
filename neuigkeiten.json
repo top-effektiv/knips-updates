@@ -1,4 +1,7 @@
 {
+ "1.1.45": [
+  "Am Mac: Ein einfacher Klick im Fadenkreuz nimmt jetzt zuverlässig das gelb umrandete Fenster. Bisher zog Knips\nmanchmal stattdessen einen neuen Rahmen auf."
+ ],
  "1.1.44": [
   "Beim allerersten Start zeigt Knips das Tastenkürzel für den Screenshot groß als Tasten, so wie sie auf der Tastatur stehen.",
   "Am Mac: Das Download-Fenster zeigt mit einem Pfeil, wohin du Knips ziehst, und sagt, was zu tun ist, wenn der Mac nachfragt."
@@ -185,6 +188,7 @@
   "Schalter „Datenschutz immer“ und Erklärung unter jedem Knopf."
  ],
  "_daten": {
+  "1.1.45": "16.12.2026",
   "1.1.44": "16.12.2026",
   "1.1.43": "15.12.2026",
   "1.1.42": "03.12.2026",
