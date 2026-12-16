@@ -1,4 +1,8 @@
 {
+ "1.1.44": [
+  "Beim allerersten Start zeigt Knips das Tastenkürzel für den Screenshot groß als Tasten, so wie sie auf der Tastatur stehen.",
+  "Am Mac: Das Download-Fenster zeigt mit einem Pfeil, wohin du Knips ziehst, und sagt, was zu tun ist, wenn der Mac nachfragt."
+ ],
  "1.1.43": [
   "Am Mac: ⌘V fügt in allen Eingabefeldern wieder ein, zum Beispiel den Lizenzschlüssel. Dazu gibt es oben das Menü „Bearbeiten“.",
   "Rechtsklick in ein Eingabefeld zeigt Ausschneiden, Kopieren, Einfügen und Alles auswählen. Leerzeichen im\neingefügten Lizenzschlüssel stören nicht mehr."
@@ -181,6 +185,7 @@
   "Schalter „Datenschutz immer“ und Erklärung unter jedem Knopf."
  ],
  "_daten": {
+  "1.1.44": "16.12.2026",
   "1.1.43": "15.12.2026",
   "1.1.42": "03.12.2026",
   "1.1.41": "27.11.2026",
