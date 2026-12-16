@@ -1,4 +1,13 @@
 {
+ "1.1.43": [
+  "Am Mac: ⌘V fügt in allen Eingabefeldern wieder ein, zum Beispiel den Lizenzschlüssel. Dazu gibt es oben das Menü „Bearbeiten“.",
+  "Rechtsklick in ein Eingabefeld zeigt Ausschneiden, Kopieren, Einfügen und Alles auswählen. Leerzeichen im\neingefügten Lizenzschlüssel stören nicht mehr."
+ ],
+ "1.1.42": [
+  "Besser schwärzen in farbigen Kundenlisten: Namen werden jetzt auch erkannt, wenn vorne in der Zeile\nein kleines Symbol steht oder der Name ohne Trennstrich mitten im Text steht („… bis Ende Januar Max Muster“).",
+  "Neu: Firmennamen vor „GmbH“, „AG“, „GmbH & Co. KG“ & Co. werden geschwärzt (Balken „Firma“).\nDie Rechtsform bleibt lesbar, damit die KI weiß, dass es um eine Firma geht.",
+  "Fahrzeugschein: Name, Vorname, Anschrift, Kennzeichen und Fahrgestellnummer werden erkannt,\nauch auf eingescannten Fahrzeugscheinen mit kleiner Schrift."
+ ],
  "1.1.41": [
   "Besser schwärzen in Listen: Namen vor einem Trennstrich („Max Mustermann | Termin | …“) werden jetzt erkannt,\nauch auf farbig hinterlegten Zeilen, etwa in Kundenverwaltung oder Excel."
  ],
@@ -172,6 +181,8 @@
   "Schalter „Datenschutz immer“ und Erklärung unter jedem Knopf."
  ],
  "_daten": {
+  "1.1.43": "15.12.2026",
+  "1.1.42": "03.12.2026",
   "1.1.41": "27.11.2026",
   "1.1.40": "27.11.2026",
   "1.1.39": "25.11.2026",
